@@ -1413,7 +1413,7 @@ impl Renderer {
             &mut self.hud_verts,
             "A/D W/S OR ARROWS: MOVE   Q/E R/F T/G: ROTATE",
             24.0,
-            56.0,
+            80.0,
             2.0,
             dim,
         );
@@ -1421,7 +1421,7 @@ impl Renderer {
             &mut self.hud_verts,
             "SPACE: HARD DROP   SHIFT: SOFT DROP   C: HOLD   P: PAUSE",
             24.0,
-            32.0,
+            56.0,
             2.0,
             dim,
         );
@@ -1429,7 +1429,7 @@ impl Renderer {
             &mut self.hud_verts,
             "M: MUTE   ESC: BACK   PAD: A/X/Y/B   STICKS: MOVE+CAM",
             24.0,
-            8.0,
+            32.0,
             2.0,
             dim,
         );
