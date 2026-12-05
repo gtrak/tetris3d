@@ -1,5 +1,7 @@
 # 3D Tetris
 
+![3D Tetris](screenshot.png)
+
 A 3D take on the stacking classic: pieces fall through an 8×8×16 well and full
 horizontal layers vaporize. Built with Rust and miniquad (OpenGL 3.3), no
 engine, no ECS, no asset files — every cube, sound and star is generated in
