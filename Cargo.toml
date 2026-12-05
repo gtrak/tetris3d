@@ -1,0 +1,12 @@
+[package]
+name = "tetris3d"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+miniquad = "0.4.11"
+glam = "0.28"
+cpal = "0.18"
+
+[profile.dev]
+opt-level = 1
